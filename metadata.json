@@ -1,0 +1,6 @@
+{
+  "name": "PRINTORA",
+  "description": "Ideas Made Tangible — Custom 3D Printing and Product Design Studio in Pune, Maharashtra, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
